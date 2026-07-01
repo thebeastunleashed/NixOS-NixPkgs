@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "@babel/cli": "^7.5.5",
-    "@babel/core": "^7.5.5",
+    "@babel/core": "^8.0.1",
     "@babel/plugin-proposal-class-properties": "^7.5.5",
     "@babel/plugin-proposal-export-default-from": "^7.5.2",
     "@babel/plugin-proposal-optional-chaining": "^7.2.0",
@@ -100,7 +100,7 @@
     "url-loader": "^2.1.0",
     "webpack": "^4.39.2",
     "webpack-bundle-analyzer": "^3.4.1",
-    "webpack-dev-server": "^3.8.0",
+    "webpack-dev-server": "^5.2.5",
     "webpack-flush-chunks": "^2.0.3",
     "webpack-node-externals": "^1.7.2"
   },
